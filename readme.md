@@ -28,7 +28,7 @@ A Data Science project focused on FIFA 20 football player performance analysis a
 - Country, Age and Wage Analysis
 
 ### Project Notebook
-``notebooks/Player_Analysis.ipynb`
+`notebooks/Player_Analysis.ipynb`
 
 ## Author
 Affan Faroqui

@@ -1,0 +1,16 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.env
+
+# Dataset - excluded until redistribution permission is confirmed
+Data/
+
+# Generated files
+*.log
+.DS_Store
+
+# Older notebook version
+notebooks/FIFA20_Player_Analysis.ipynb

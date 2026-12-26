@@ -153,12 +153,10 @@ This helped explore different player skill profiles without using the overall ra
 ![EDA Visualizations](assets/02_eda_visualizations.png)
 
 ### 3. KMeans Player Clusters
-
-![KMeans Clusters](assets/04_kmeans_clusters.png)
+![KMeans Clusters](assets/03_kmeans_clusters.png)
 
 ### 4. Key Insights
-
-![Key Insights](assets/05_key_insights.png)
+![Key Insights](assets/04_key_insights.png)
 
 ## Repository Structure
 
